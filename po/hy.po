@@ -3,112 +3,110 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-02 15:53+0000\n"
-"PO-Revision-Date: 2026-11-21 21:04+0000\n"
-"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
-"Language-Team: Armenian <https://l10n.elementaryos.org/projects/screenshot/"
-"screenshot/hy/>\n"
-"Language: hy\n"
+"PO-Revision-Date: 2016-06-01 15:21+0000\n"
+"Last-Translator: Launchpad Translations Administrators <Unknown>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-04-05 07:43+0000\n"
+"X-Generator: Launchpad (build 18335)\n"
 
 #: src/Application.vala:21
 msgid "Screenshots"
-msgstr "Էկրանի նկարներ"
+msgstr ""
 
 #: src/Application.vala:33
 msgid "Capture area"
-msgstr "Նկարել ընտրված տարածքը"
+msgstr ""
 
 #: src/Application.vala:34
 msgid "Capture the whole screen"
-msgstr "Նկարել ամբողջ էկրանը"
+msgstr ""
 
 #: src/Application.vala:35
 msgid "Capture active window"
-msgstr "Նկարել ակտիվ պատուհանը"
+msgstr ""
 
 #: src/Application.vala:36
 msgid "Take screenshot after specified delay"
-msgstr "Էկրանի նկար անել նշված ժամանակի անցնելուց հետո"
+msgstr ""
 
 #: src/Application.vala:37
 msgid "Seconds"
-msgstr "Վայրկյան"
+msgstr ""
 
 #: src/Application.vala:38
 msgid "Include the pointer with the screenshot"
-msgstr "Ներառել ցուցիչը էկրանի նկարում"
+msgstr ""
 
 #: src/Application.vala:39
 msgid "Redact system text"
-msgstr "Քողարկել համակարգային տեքստը"
+msgstr ""
 
 #: src/Application.vala:40
 msgid "Save screenshot to clipboard"
-msgstr "Պահպանել էկրանի նկարը սեղմատախտակում"
+msgstr ""
 
 #: src/Application.vala:208
 msgid "Could not capture screenshot"
-msgstr "Չհաջողվեց նկարել էկրանը"
+msgstr ""
 
 #: src/Application.vala:209
 msgid "Image not saved"
-msgstr "Պատկերը չի պահպանվել"
+msgstr ""
 
 #: src/SaveDialog.vala:38
 msgid "Screenshot"
-msgstr "Էկրանի նկար"
+msgstr ""
 
 #: src/SaveDialog.vala:79
 msgid "Save Image as…"
-msgstr "Պահպանել պատկերը որպես…"
+msgstr ""
 
 #. / TRANSLATORS: %s represents a timestamp here
 #: src/SaveDialog.vala:84
 #, c-format
 msgid "Screenshot from %s"
-msgstr "Էկրանի նկար՝ %s-ից"
+msgstr ""
 
 #: src/SaveDialog.vala:90
 msgid "Name"
-msgstr "Անուն"
+msgstr ""
 
 #: src/SaveDialog.vala:115
 msgid "File Type"
-msgstr "Ֆայլի տեսակ"
+msgstr ""
 
 #: src/SaveDialog.vala:138
 msgid "Folder"
-msgstr "Պանակ"
+msgstr ""
 
 #: src/SaveDialog.vala:176
 msgid "Copy to Clipboard"
-msgstr "Պատճենել սեղմատախտակին"
+msgstr ""
 
 #: src/SaveDialog.vala:178
 msgid "Cancel"
-msgstr "Չեղարկել"
+msgstr ""
 
 #: src/SaveDialog.vala:180
 msgid "Save"
-msgstr "Պահպանել"
+msgstr ""
 
 #: src/SaveDialog.vala:186
 msgid "Filename can't be blank"
-msgstr "Ֆայլի անունը չի կարող դատարկ լինել"
+msgstr ""
 
 #: src/SaveDialog.vala:189
 msgid "Filename can't contain “/”"
-msgstr "Ֆայլի անունը չի կարող պարունակել «/»"
+msgstr ""
 
 #: src/SaveDialog.vala:219
 msgid "Select Screenshots Folder…"
-msgstr "Ընտրել էկրանի նկարների պանակը…"
+msgstr ""
 
 #: src/SaveDialog.vala:220
 msgid "Select"
-msgstr "Ընտրել"
+msgstr ""

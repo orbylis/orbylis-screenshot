@@ -71,9 +71,9 @@ public class Screenshot.SaveDialog : Granite.Dialog {
             margin_top = 18,
             margin_bottom = 18
         };
-        preview.add_css_class (Granite.STYLE_CLASS_CARD);
-        preview.add_css_class (Granite.STYLE_CLASS_CHECKERBOARD);
-        preview.add_css_class (Granite.STYLE_CLASS_ROUNDED);
+        preview.add_css_class ("card");
+        preview.add_css_class ("checkerboard");
+        preview.add_css_class ("rounded");
         preview.add_controller (drag_source);
 
         var dialog_label = new Granite.HeaderLabel (_("Save Image as…"));
@@ -103,8 +103,8 @@ public class Screenshot.SaveDialog : Granite.Dialog {
             wrap = true,
             xalign = 1
         };
-        validation_label.add_css_class (Granite.STYLE_CLASS_SMALL_LABEL);
-        validation_label.add_css_class (Granite.STYLE_CLASS_ERROR);
+        validation_label.add_css_class ("small-label");
+        validation_label.add_css_class ("error");
 
         var name_message_revealer = new Gtk.Revealer () {
             child = validation_label,
@@ -180,7 +180,7 @@ public class Screenshot.SaveDialog : Granite.Dialog {
 
         var save_btn = (Gtk.Button) add_button (_("Save"), Gtk.ResponseType.APPLY);
         save_btn.receives_default = true;
-        save_btn.add_css_class (Granite.STYLE_CLASS_SUGGESTED_ACTION);
+        save_btn.add_css_class ("suggested-action");
 
         name_entry.changed.connect (() => {
             if (name_entry.text.length == 0) {
